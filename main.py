@@ -141,7 +141,7 @@ TEXTS = {
         "btn_search_otp": "🔍 𝗦𝗘𝗔𝗥𝗖𝗛 𝗢𝗧𝗣",
         "btn_2fa": "⚡ 𝗚𝗘𝗧 𝟮𝗙𝗔",
         "btn_balance": "💰 𝗕𝗔𝗟𝗔𝗡𝗖𝗘",
-        "btn_my_numbers": "📜 𝗠𝗬 𝗡𝗨𝗠𝗕𝗘𝗥𝗦",
+        "btn_my_numbers": "📜 𝗠𝗬𝗡𝗨𝗠𝗕𝗘𝗥𝗦",
         "btn_my_withdraws": "🧾 𝗠𝗬 𝗪𝗜𝗧𝗛𝗗𝗥𝗔𝗪𝗦",
         "btn_promo": "🎟️ 𝗣𝗥𝗢𝗠𝗢 𝗖𝗢𝗗𝗘",
         "btn_refer": "🎁 𝗥𝗘𝗙𝗘𝗥 𝗔𝗡𝗗 𝗘𝗔𝗥𝗡",
@@ -151,13 +151,13 @@ TEXTS = {
         "btn_traffic": "🚦 𝗧𝗥𝗔𝗙𝗙𝗜𝗖",
         "btn_admin_panel": "⚙️ 𝗔𝗗𝗠𝗜𝗡 𝗣𝗔𝗡𝗘𝗟 ⚙️",
         "banned": "🚫 YOU ARE BANNED 🚫",
-        "maintenance": "🛠️ <b>BOT UNDER MAINTENANCE</b>
+        "maintenance": """🛠️ <b>BOT UNDER MAINTENANCE</b>
 
 <blockquote>⚙️ System is being upgraded by <b>MI TEAM</b>.
-⏳ Please try again shortly!</blockquote>",
-        "support_text": "💬 *SUPPORT & LINKS* 🎧
+⏳ Please try again shortly!</blockquote>""",
+        "support_text": """💬 *SUPPORT & LINKS* 🎧
 
-Tap a button below to connect with us 📩",
+Tap a button below to connect with us 📩""",
         "btn_support_inline": "💬 SUPPORT",
         "btn_developer": "👨‍💻 DEVELOPER",
         "btn_active_range": "📡 ACTIVE RANGE",
