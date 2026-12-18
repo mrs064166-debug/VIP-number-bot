@@ -72,13 +72,13 @@ FORCE_JOIN_CHANNELS = [
         "key": "fjoin_2",
         "title": "💬 Live OTP Group 2",
         "chat_id": "@Otp_Mi_Team",
-        "url": "https://t.me/mi_team_2",
+        "url": "https://t.me/Otp_Mi_Team",
     },
     {
         "key": "fjoin_3",
         "title": "🚀 MI Team Updates 3",
         "chat_id": "@Miteam_official786_bd",
-        "url": "https://t.me/mi_team_3",
+        "url": "https://t.me/Miteam_official786_bd",
     },
 ]
 
